@@ -120,6 +120,6 @@ The Revenut source code is made available under the [**Apache 2.0 license**](LIC
 
 
 
-
+Contributors:
 - Vaansh Dixit
 - Mushkan Agarwal
